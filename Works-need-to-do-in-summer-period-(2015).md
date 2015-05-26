@@ -5,3 +5,8 @@ This is the list of the works we need to do in this summer period of HLib:
 - Soldering prototypes.
 - Design automatic testers scripts and/or programs.
 - Document manuals, and reports.
+
+Hard deadlines:
+- End of June 2015: first prototypes must be finished.
+- End of July 2015: Finish second prototypes.
+- Mid of August 2015: Final layouts.
